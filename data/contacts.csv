@@ -1,0 +1,501 @@
+contact_id,company_id,source_id,first_name,last_name,email,phone,job_title,lead_status,lead_score
+1,11,7,Galo,Arnal,galo.arnal@adora.net,+34821 037 372,CEO,Customer,37
+2,6,1,José María,Tejada,josé maría.tejada@banca.com,+34927 588 512,IT Manager,New,27
+3,15,8,Carmen,Prieto,carmen.prieto@santos.com,+34982109739,Software Engineer,Customer,70
+4,10,10,Sabas,Menendez,sabas.menendez@suministros.net,+34845 894 973,IT Manager,Qualified,41
+5,8,9,Emelina,Coca,emelina.coca@compania.org,+34943 344 131,Operations Manager,Qualified,19
+6,13,3,Vicente,Sastre,vicente.sastre@restauracion.com,+34 828 478 922,Software Engineer,Customer,45
+7,2,5,Héctor,Neira,héctor.neira@arrieta.com,+34 983 42 72 81,HR Manager,Contacted,64
+8,9,3,Severo,Galván,severo.galván@soluciones.com,+34 948 69 92 92,IT Manager,Opportunity,5
+9,13,5,Plácido,Vilalta,plácido.vilalta@restauracion.com,+34841 364 668,Business Analyst,Customer,4
+10,20,8,Eutimio,Rivero,eutimio.rivero@hnos.com,+34 827 060 223,CRM Specialist,Opportunity,6
+11,15,3,Juan Antonio,Almansa,juan antonio.almansa@santos.com,+34854 211 393,Data Analyst,Opportunity,81
+12,1,5,Camila,Llanos,camila.llanos@mineria.com,+34 901911739,Software Engineer,Contacted,17
+13,19,4,Angelino,Vall,angelino.vall@comercializadora.es,+34983924290,HR Manager,Customer,13
+14,11,1,Delia,Enríquez,delia.enríquez@adora.net,+34 922 77 94 00,Software Engineer,Customer,72
+15,14,6,Matías,Sobrino,matías.sobrino@humberto.es,+34 806 243 168,IT Manager,Opportunity,61
+16,19,3,Edelmiro,Ramirez,edelmiro.ramirez@comercializadora.es,+34825 705 397,Software Engineer,Opportunity,37
+17,4,1,Carmina,Barrio,carmina.barrio@hotel.com,+34925910576,Marketing Manager,Customer,47
+18,6,1,Maximino,Jove,maximino.jove@banca.com,+34882 372 992,Business Analyst,Contacted,40
+19,2,2,Chema,Pallarès,chema.pallarès@arrieta.com,+34848 969 646,Operations Manager,New,62
+20,11,9,Ulises,Villa,ulises.villa@adora.net,+34881 38 81 86,Operations Manager,Opportunity,10
+21,8,5,Herberto,Rivera,herberto.rivera@compania.org,+34 886045251,IT Manager,Contacted,93
+22,2,3,Dionisia,Puig,dionisia.puig@arrieta.com,+34 982 81 44 36,Data Analyst,Customer,95
+23,14,8,Feliciana,Barros,feliciana.barros@humberto.es,+34976 681 633,CRM Specialist,New,42
+24,19,1,Vasco,Bermejo,vasco.bermejo@comercializadora.es,+34 947 13 44 69,Marketing Manager,Qualified,80
+25,16,2,Isaías,Barceló,isaías.barceló@prado.com,+34842 24 48 90,Sales Manager,Opportunity,19
+26,12,6,Benito,Aguilar,benito.aguilar@manzano.es,+34 972437213,Data Analyst,Opportunity,64
+27,11,7,Lola,Querol,lola.querol@adora.net,+34 966 656 763,CRM Specialist,Opportunity,42
+28,17,8,Isa,Ferrando,isa.ferrando@finanzas.com,+34 946850153,Marketing Manager,Customer,84
+29,20,10,Marco,Jove,marco.jove@hnos.com,+34 977 34 15 14,HR Manager,New,20
+30,11,5,Kike,Llorens,kike.llorens@adora.net,+34 733 99 22 58,Operations Manager,Customer,38
+31,14,5,Elodia,Reina,elodia.reina@humberto.es,+34 697 305 025,CEO,Qualified,99
+32,16,10,Teófila,Lerma,teófila.lerma@prado.com,+34948 660 372,CEO,Contacted,96
+33,6,1,Camila,Bou,camila.bou@banca.com,+34901522483,IT Manager,Customer,83
+34,15,10,Miguela,Somoza,miguela.somoza@santos.com,+34982 424 952,Marketing Manager,Contacted,65
+35,15,7,Jaime,Linares,jaime.linares@santos.com,+34 925 26 70 07,Marketing Manager,New,13
+36,1,1,Eladio,Vélez,eladio.vélez@mineria.com,+34 842793638,Data Analyst,Opportunity,93
+37,8,6,Ignacio,Vallejo,ignacio.vallejo@compania.org,+34946 92 25 52,CRM Specialist,Customer,90
+38,8,3,Samanta,Girón,samanta.girón@compania.org,+34874 32 80 30,IT Manager,Contacted,5
+39,2,6,Cristian,Pavón,cristian.pavón@arrieta.com,+34 888 32 15 69,Business Analyst,Qualified,30
+40,6,10,Hortensia,Vélez,hortensia.vélez@banca.com,+34886 750 409,Data Analyst,Customer,93
+41,3,7,Humberto,Hernandez,humberto.hernandez@hermanos.net,+34942 653 442,Operations Manager,Qualified,50
+42,16,5,Cristóbal,Zorrilla,cristóbal.zorrilla@prado.com,+34887 73 46 56,HR Manager,Contacted,17
+43,18,5,Darío,Maza,darío.maza@donaire.org,+34878 625 974,HR Manager,Qualified,59
+44,10,3,Miguel,Baena,miguel.baena@suministros.net,+34 842 373 516,IT Manager,Qualified,27
+45,9,4,Buenaventura,Batlle,buenaventura.batlle@soluciones.com,+34955681482,Sales Manager,Qualified,26
+46,6,4,Valero,Águila,valero.águila@banca.com,+34987 31 67 06,Software Engineer,Opportunity,46
+47,16,4,María Carmen,Gutierrez,maría carmen.gutierrez@prado.com,+34 846 222 792,Software Engineer,Opportunity,11
+48,14,1,Aitor,Baños,aitor.baños@humberto.es,+34876 385 641,HR Manager,Customer,68
+49,6,7,Hilda,Escamilla,hilda.escamilla@banca.com,+34 977307428,CRM Specialist,Opportunity,59
+50,3,9,Dionisio,Vilar,dionisio.vilar@hermanos.net,+34925051809,Data Analyst,Contacted,74
+51,10,7,Serafina,Múgica,serafina.múgica@suministros.net,+34 825688807,Data Analyst,Contacted,6
+52,19,5,Jose Antonio,Vélez,jose antonio.vélez@comercializadora.es,+34926 74 54 81,HR Manager,Opportunity,95
+53,4,1,María Carmen,Rico,maría carmen.rico@hotel.com,+34969872988,Sales Manager,Opportunity,59
+54,16,9,Dominga,Tello,dominga.tello@prado.com,+34 920 47 61 98,HR Manager,Contacted,45
+55,2,4,Marcial,Sedano,marcial.sedano@arrieta.com,+34911 011 972,CRM Specialist,Opportunity,100
+56,9,4,Otilia,Gárate,otilia.gárate@soluciones.com,+34 887 10 23 93,Business Analyst,Opportunity,53
+57,15,8,Candelas,Carranza,candelas.carranza@santos.com,+34 973 01 07 78,IT Manager,Customer,81
+58,6,9,Paulino,Matas,paulino.matas@banca.com,+34974 788 316,Marketing Manager,Opportunity,95
+59,1,3,Aristides,Hervás,aristides.hervás@mineria.com,+34949 766 582,Data Analyst,Customer,12
+60,17,4,Aitor,Baena,aitor.baena@finanzas.com,+34874 534 215,Marketing Manager,Customer,74
+61,8,7,Fito,Blanes,fito.blanes@compania.org,+34949 667 255,CRM Specialist,Qualified,50
+62,4,4,Cruz,Clavero,cruz.clavero@hotel.com,+34 916398122,CEO,New,18
+63,11,6,Godofredo,Prada,godofredo.prada@adora.net,+34 901622398,IT Manager,Opportunity,31
+64,16,10,Lucas,Pereira,lucas.pereira@prado.com,+34 827 393 015,Operations Manager,Qualified,8
+65,2,9,Andrea,Sevilla,andrea.sevilla@arrieta.com,+34 926 212 531,Data Analyst,New,6
+66,10,1,Reina,Laguna,reina.laguna@suministros.net,+34981 905 217,HR Manager,New,80
+67,19,6,Raimundo,Redondo,raimundo.redondo@comercializadora.es,+34 923 988 328,Sales Manager,Contacted,64
+68,12,10,Osvaldo,Rocamora,osvaldo.rocamora@manzano.es,+34811070247,IT Manager,Opportunity,97
+69,13,5,Nando,Fernandez,nando.fernandez@restauracion.com,+34 874865907,Data Analyst,New,55
+70,2,1,Ricarda,Marqués,ricarda.marqués@arrieta.com,+34 874 631 598,CEO,Qualified,100
+71,11,2,Alejo,Urrutia,alejo.urrutia@adora.net,+34 848490815,CRM Specialist,New,74
+72,12,6,Severo,Mulet,severo.mulet@manzano.es,+34883 245 579,Operations Manager,Opportunity,2
+73,5,8,Ruperto,Alberdi,ruperto.alberdi@desarrollo.es,+34746 769 182,Marketing Manager,Qualified,63
+74,5,2,Máxima,Agustín,máxima.agustín@desarrollo.es,+34 820 388 390,Software Engineer,Qualified,14
+75,9,3,Daniel,Alvarez,daniel.alvarez@soluciones.com,+34 980931139,Data Analyst,Opportunity,83
+76,11,5,Ariel,Franch,ariel.franch@adora.net,+34 920 562 647,Software Engineer,Qualified,97
+77,10,1,Mauricio,Sabater,mauricio.sabater@suministros.net,+34 825 03 98 68,CRM Specialist,Qualified,53
+78,20,7,Cristian,Cordero,cristian.cordero@hnos.com,+34973 49 94 73,Marketing Manager,Customer,51
+79,16,7,Verónica,Fuster,verónica.fuster@prado.com,+34822422246,CEO,Customer,42
+80,9,5,Anastasio,Ferrán,anastasio.ferrán@soluciones.com,+34883 40 36 12,HR Manager,Customer,52
+81,4,2,Pablo,Mayoral,pablo.mayoral@hotel.com,+34 873 226 085,CRM Specialist,Customer,69
+82,17,8,Amor,Cortes,amor.cortes@finanzas.com,+34882 61 66 25,Business Analyst,Contacted,51
+83,6,10,Jenny,Querol,jenny.querol@banca.com,+34982 79 18 26,Data Analyst,Customer,87
+84,12,8,Begoña,Serra,begoña.serra@manzano.es,+34821 77 96 08,Marketing Manager,Opportunity,74
+85,14,2,Joel,Pavón,joel.pavón@humberto.es,+34 948760802,Business Analyst,Customer,68
+86,10,6,Alfonso,Zamorano,alfonso.zamorano@suministros.net,+34821084474,Sales Manager,Contacted,89
+87,9,4,María Jesús,Fábregas,maría jesús.fábregas@soluciones.com,+34 923 13 31 39,HR Manager,Customer,45
+88,12,3,Agustina,Ureña,agustina.ureña@manzano.es,+34 985427986,HR Manager,Customer,75
+89,6,9,Gabriel,Cornejo,gabriel.cornejo@banca.com,+34886375824,IT Manager,Opportunity,7
+90,10,9,Zaida,Higueras,zaida.higueras@suministros.net,+34975 09 30 90,Sales Manager,Contacted,70
+91,17,2,Plácido,Bermúdez,plácido.bermúdez@finanzas.com,+34807 398 016,HR Manager,Qualified,70
+92,7,3,Nuria,Jáuregui,nuria.jáuregui@sastre.org,+34731 78 13 67,Operations Manager,Qualified,92
+93,6,9,Lalo,Moliner,lalo.moliner@banca.com,+34928 810 034,HR Manager,Qualified,78
+94,15,1,Francisco Javier,Sanmartín,francisco javier.sanmartín@santos.com,+34 845 86 38 48,Business Analyst,Contacted,30
+95,8,6,Virgilio,Solís,virgilio.solís@compania.org,+34922 612 344,Software Engineer,Customer,4
+96,14,1,Adolfo,Montoya,adolfo.montoya@humberto.es,+34 811 11 87 74,IT Manager,Contacted,38
+97,19,4,Irene,Calvo,irene.calvo@comercializadora.es,+34845 41 23 65,IT Manager,New,13
+98,1,10,Encarnación,Abad,encarnación.abad@mineria.com,+34876743125,Business Analyst,Contacted,54
+99,18,5,Guillermo,Mancebo,guillermo.mancebo@donaire.org,+34844 581 498,IT Manager,Opportunity,38
+100,6,1,Manuel,Lillo,manuel.lillo@banca.com,+34976 56 74 49,Marketing Manager,New,14
+101,20,9,Crescencia,Tovar,crescencia.tovar@hnos.com,+34 874367711,Sales Manager,New,46
+102,19,3,Roque,Pardo,roque.pardo@comercializadora.es,+34 949 776 662,HR Manager,New,100
+103,3,6,Dominga,Chacón,dominga.chacón@hermanos.net,+34731781475,HR Manager,Qualified,47
+104,17,10,Armando,Barba,armando.barba@finanzas.com,+34 977650833,Business Analyst,New,4
+105,6,10,Nadia,Mayoral,nadia.mayoral@banca.com,+34971359377,Software Engineer,New,30
+106,9,1,Demetrio,Ruiz,demetrio.ruiz@soluciones.com,+34 826662673,HR Manager,Customer,82
+107,2,3,Candelario,Gomez,candelario.gomez@arrieta.com,+34862 58 47 02,Operations Manager,Qualified,20
+108,17,2,Rosario,Echeverría,rosario.echeverría@finanzas.com,+34735 887 574,Sales Manager,Customer,78
+109,12,7,Gabriel,Verdugo,gabriel.verdugo@manzano.es,+34986154079,Operations Manager,Opportunity,26
+110,18,5,Galo,Arnal,galo.arnal@donaire.org,+34871536113,CRM Specialist,Customer,74
+111,15,6,Pía,Rebollo,pía.rebollo@santos.com,+34 885105780,Sales Manager,Opportunity,34
+112,11,1,Efraín,Márquez,efraín.márquez@adora.net,+34 886096189,CEO,New,44
+113,8,7,Rico,Tolosa,rico.tolosa@compania.org,+34 987603797,CEO,Qualified,87
+114,14,1,Patricia,Mancebo,patricia.mancebo@humberto.es,+34985223770,Data Analyst,Contacted,100
+115,10,1,Encarnacion,Rebollo,encarnacion.rebollo@suministros.net,+34986 52 58 37,CEO,Qualified,54
+116,6,9,Rodolfo,Tomas,rodolfo.tomas@banca.com,+34985 701 744,Software Engineer,Customer,43
+117,19,6,Pascuala,Tirado,pascuala.tirado@comercializadora.es,+34949 612 943,Business Analyst,Qualified,64
+118,9,8,Marisela,Acevedo,marisela.acevedo@soluciones.com,+34 847 63 36 36,IT Manager,Customer,47
+119,10,3,Anabel,Artigas,anabel.artigas@suministros.net,+34 976659693,Marketing Manager,Customer,38
+120,2,5,Lisandro,Rico,lisandro.rico@arrieta.com,+34974211258,Marketing Manager,New,52
+121,1,9,Nacho,Serrano,nacho.serrano@mineria.com,+34944 140 427,CEO,Contacted,45
+122,1,10,Gala,Ocaña,gala.ocaña@mineria.com,+34 983 732 263,Sales Manager,Customer,80
+123,4,4,Aurora,Sans,aurora.sans@hotel.com,+34 924411637,IT Manager,Contacted,57
+124,3,7,Fernanda,Palmer,fernanda.palmer@hermanos.net,+34824942024,Business Analyst,Contacted,14
+125,13,7,Gervasio,Gras,gervasio.gras@restauracion.com,+34 885801920,CEO,New,73
+126,16,7,Lupe,Perea,lupe.perea@prado.com,+34923 08 61 75,CRM Specialist,Opportunity,22
+127,1,2,Prudencio,Tormo,prudencio.tormo@mineria.com,+34 922676576,IT Manager,New,62
+128,19,1,Nuria,Franco,nuria.franco@comercializadora.es,+34 973 38 32 85,HR Manager,Contacted,79
+129,17,6,Borja,Miguel,borja.miguel@finanzas.com,+34 942494621,IT Manager,Contacted,42
+130,4,5,Salvador,Gómez,salvador.gómez@hotel.com,+34 845171981,Data Analyst,Qualified,22
+131,19,7,Vicenta,Buendía,vicenta.buendía@comercializadora.es,+34 824 710 918,Data Analyst,Opportunity,11
+132,6,3,Mireia,Falcó,mireia.falcó@banca.com,+34971 069 841,Marketing Manager,Contacted,67
+133,17,7,Candelas,Requena,candelas.requena@finanzas.com,+34 985 18 30 58,IT Manager,Opportunity,46
+134,6,4,Leonor,Peral,leonor.peral@banca.com,+34978210111,IT Manager,Contacted,34
+135,6,9,Heliodoro,Vega,heliodoro.vega@banca.com,+34 983 449 483,Software Engineer,Opportunity,34
+136,13,10,Aureliano,Fabregat,aureliano.fabregat@restauracion.com,+34 976 81 63 34,CEO,Contacted,35
+137,15,8,Primitiva,Camino,primitiva.camino@santos.com,+34983 86 26 88,CRM Specialist,Customer,27
+138,2,1,Moisés,Vilaplana,moisés.vilaplana@arrieta.com,+34 922935858,Marketing Manager,Qualified,57
+139,8,1,Sebastián,Viana,sebastián.viana@compania.org,+34 912 507 329,CRM Specialist,Contacted,95
+140,17,7,Baldomero,Tena,baldomero.tena@finanzas.com,+34 900 13 06 36,Marketing Manager,Contacted,70
+141,5,4,Pedro,Rico,pedro.rico@desarrollo.es,+34841229469,IT Manager,New,18
+142,20,8,Serafina,Ortiz,serafina.ortiz@hnos.com,+34859 186 586,CRM Specialist,Customer,17
+143,13,10,Albert,Alarcón,albert.alarcón@restauracion.com,+34 948 476 410,IT Manager,New,83
+144,4,3,Mirta,Aguiló,mirta.aguiló@hotel.com,+34800 13 22 71,Business Analyst,Opportunity,35
+145,13,7,Lalo,Coloma,lalo.coloma@restauracion.com,+34 849 04 66 29,CRM Specialist,Opportunity,1
+146,8,2,Laura,Llobet,laura.llobet@compania.org,+34971 854 021,CEO,New,78
+147,16,4,Gregorio,Bayo,gregorio.bayo@prado.com,+34984000231,CEO,New,64
+148,3,5,Marcela,Boada,marcela.boada@hermanos.net,+34845 510 153,CRM Specialist,Qualified,43
+149,15,9,Marisela,Ríos,marisela.ríos@santos.com,+34 866311822,Software Engineer,Opportunity,77
+150,14,3,Dolores,Anguita,dolores.anguita@humberto.es,+34900748919,Operations Manager,Contacted,65
+151,15,7,Emiliana,Checa,emiliana.checa@santos.com,+34 927506421,HR Manager,Qualified,66
+152,17,7,María Ángeles,Carranza,maría ángeles.carranza@finanzas.com,+34 980 499 159,HR Manager,Opportunity,27
+153,8,9,Maite,Gallego,maite.gallego@compania.org,+34925 315 816,IT Manager,Opportunity,97
+154,9,6,Liliana,Barreda,liliana.barreda@soluciones.com,+34845 166 923,Software Engineer,Opportunity,100
+155,14,6,Ana Sofía,Cano,ana sofía.cano@humberto.es,+34 822928774,IT Manager,Customer,2
+156,20,2,Luna,Moliner,luna.moliner@hnos.com,+34 847 555 257,Operations Manager,Qualified,6
+157,10,3,África,Roda,áfrica.roda@suministros.net,+34877271956,CEO,Contacted,31
+158,14,1,Nicolasa,Córdoba,nicolasa.córdoba@humberto.es,+34 924 938 315,HR Manager,Qualified,72
+159,12,3,Tito,Catalán,tito.catalán@manzano.es,+34 883750442,Software Engineer,Customer,66
+160,1,9,Benita,Ocaña,benita.ocaña@mineria.com,+34 822272181,Sales Manager,Contacted,95
+161,11,6,Lucas,Morera,lucas.morera@adora.net,+34879 39 61 42,Software Engineer,New,72
+162,15,3,Marco,Soto,marco.soto@santos.com,+34900 652 700,Business Analyst,Opportunity,19
+163,1,4,Trini,Gárate,trini.gárate@mineria.com,+34 743 44 52 15,CRM Specialist,Qualified,8
+164,14,8,Pacífica,Murillo,pacífica.murillo@humberto.es,+34882 856 620,IT Manager,New,50
+165,9,4,Heliodoro,Iñiguez,heliodoro.iñiguez@soluciones.com,+34 987 77 06 09,Business Analyst,Customer,73
+166,17,5,Néstor,Correa,néstor.correa@finanzas.com,+34 821 442 553,CEO,New,86
+167,7,3,Roque,Fiol,roque.fiol@sastre.org,+34946 152 908,Business Analyst,New,63
+168,1,6,Lilia,Sanjuan,lilia.sanjuan@mineria.com,+34926963260,Operations Manager,Opportunity,99
+169,4,3,Pepita,Mateos,pepita.mateos@hotel.com,+34884 749 241,Sales Manager,Customer,35
+170,18,9,Teófilo,Rocamora,teófilo.rocamora@donaire.org,+34927372997,Operations Manager,Contacted,100
+171,2,2,Victor,Castelló,victor.castelló@arrieta.com,+34 983 841 617,Software Engineer,Customer,43
+172,13,9,Zaida,Moles,zaida.moles@restauracion.com,+34 959 023 837,Data Analyst,Qualified,1
+173,5,3,Baudelio,Jover,baudelio.jover@desarrollo.es,+34881 593 309,Operations Manager,New,9
+174,13,5,Francisco Jose,Madrigal,francisco jose.madrigal@restauracion.com,+34966 00 87 90,CEO,New,30
+175,17,9,Ramiro,Feijoo,ramiro.feijoo@finanzas.com,+34 920 48 75 32,Sales Manager,Qualified,45
+176,2,8,Tito,Chaparro,tito.chaparro@arrieta.com,+34944 372 894,Business Analyst,Opportunity,21
+177,17,2,Ale,Bou,ale.bou@finanzas.com,+34825 52 08 00,CRM Specialist,New,23
+178,12,5,Cebrián,Vilaplana,cebrián.vilaplana@manzano.es,+34 886949187,IT Manager,Qualified,3
+179,10,4,Aarón,Verdú,aarón.verdú@suministros.net,+34883 00 67 75,Business Analyst,Contacted,30
+180,15,7,Liliana,Plaza,liliana.plaza@santos.com,+34900257868,Marketing Manager,Customer,21
+181,19,7,Maximino,Pinto,maximino.pinto@comercializadora.es,+34 881 796 986,IT Manager,Customer,82
+182,4,8,Plinio,Mariscal,plinio.mariscal@hotel.com,+34 875 459 347,Marketing Manager,Opportunity,1
+183,5,8,Cándido,Madrid,cándido.madrid@desarrollo.es,+34844 991 897,CEO,Contacted,70
+184,13,3,Eliana,Avilés,eliana.avilés@restauracion.com,+34 937 947 284,Data Analyst,Contacted,67
+185,7,2,Danilo,Abascal,danilo.abascal@sastre.org,+34843 23 88 95,Software Engineer,Customer,27
+186,20,7,Lucía,Rivera,lucía.rivera@hnos.com,+34922 868 342,IT Manager,Qualified,99
+187,16,2,Felisa,Tur,felisa.tur@prado.com,+34883249043,Sales Manager,Contacted,42
+188,18,2,Matilde,Sotelo,matilde.sotelo@donaire.org,+34842 751 407,Operations Manager,Qualified,39
+189,18,10,Manolo,Meléndez,manolo.meléndez@donaire.org,+34928 238 162,HR Manager,New,84
+190,19,8,Purificación,Carvajal,purificación.carvajal@comercializadora.es,+34823079916,Sales Manager,Qualified,68
+191,3,4,Otilia,Orozco,otilia.orozco@hermanos.net,+34 711 35 67 36,IT Manager,Contacted,49
+192,11,8,Horacio,Armas,horacio.armas@adora.net,+34800145831,IT Manager,Customer,82
+193,4,4,Tere,Sanz,tere.sanz@hotel.com,+34 876 99 44 37,HR Manager,Qualified,29
+194,3,3,Ana,Pareja,ana.pareja@hermanos.net,+34979 46 92 31,IT Manager,Opportunity,90
+195,16,10,Purificación,Ledesma,purificación.ledesma@prado.com,+34920 293 866,Marketing Manager,New,87
+196,13,8,Heliodoro,Vélez,heliodoro.vélez@restauracion.com,+34 822 130 483,Data Analyst,Contacted,25
+197,4,8,Lisandro,Torrens,lisandro.torrens@hotel.com,+34841 603 749,Operations Manager,Contacted,62
+198,18,7,Humberto,Castillo,humberto.castillo@donaire.org,+34 943 95 12 16,CRM Specialist,Customer,15
+199,5,10,Vanesa,Adán,vanesa.adán@desarrollo.es,+34 941946055,Operations Manager,Opportunity,35
+200,6,6,Carmina,Goicoechea,carmina.goicoechea@banca.com,+34921 62 48 44,HR Manager,Contacted,18
+201,3,6,Celestino,Moles,celestino.moles@hermanos.net,+34982 31 45 21,Marketing Manager,Qualified,47
+202,13,8,Herberto,Arregui,herberto.arregui@restauracion.com,+34 955 92 02 83,HR Manager,Opportunity,1
+203,5,2,Edelmira,Gras,edelmira.gras@desarrollo.es,+34 984 28 32 71,Business Analyst,Customer,96
+204,9,4,Yolanda,Ferrer,yolanda.ferrer@soluciones.com,+34726 81 08 63,CRM Specialist,Qualified,95
+205,16,2,Federico,Palmer,federico.palmer@prado.com,+34 966650370,CRM Specialist,Customer,85
+206,12,9,Tatiana,Colomer,tatiana.colomer@manzano.es,+34963 57 86 63,Business Analyst,Opportunity,91
+207,5,9,Fortunata,Gonzalo,fortunata.gonzalo@desarrollo.es,+34920422724,Data Analyst,Qualified,27
+208,20,3,Rosalina,Manzanares,rosalina.manzanares@hnos.com,+34874 06 71 78,Operations Manager,Qualified,66
+209,4,10,Renato,Olivares,renato.olivares@hotel.com,+34883 067 896,Data Analyst,Opportunity,34
+210,13,6,Jerónimo,Saez,jerónimo.saez@restauracion.com,+34855015841,Operations Manager,Opportunity,53
+211,14,2,Haroldo,Fuster,haroldo.fuster@humberto.es,+34988270133,Marketing Manager,Contacted,12
+212,3,9,Renata,Espinosa,renata.espinosa@hermanos.net,+34 820461872,HR Manager,Customer,57
+213,14,2,Rufino,Lumbreras,rufino.lumbreras@humberto.es,+34 973 849 967,Sales Manager,Opportunity,57
+214,6,7,Sancho,Pou,sancho.pou@banca.com,+34822859524,IT Manager,New,30
+215,6,6,Chelo,Marí,chelo.marí@banca.com,+34 880782660,Sales Manager,Contacted,24
+216,18,2,José,Martínez,josé.martínez@donaire.org,+34981 23 10 24,Data Analyst,Contacted,28
+217,3,9,Gerardo,Tapia,gerardo.tapia@hermanos.net,+34 983837780,Sales Manager,Qualified,78
+218,7,4,Félix,Zaragoza,félix.zaragoza@sastre.org,+34963 36 66 96,Sales Manager,Contacted,26
+219,17,7,Tomasa,Arnau,tomasa.arnau@finanzas.com,+34849 41 43 02,CRM Specialist,New,29
+220,12,10,Marcela,Campo,marcela.campo@manzano.es,+34 941654805,Marketing Manager,Qualified,47
+221,17,8,Herminio,Pinilla,herminio.pinilla@finanzas.com,+34842812531,Operations Manager,Opportunity,20
+222,13,8,Isa,Rodríguez,isa.rodríguez@restauracion.com,+34947 31 78 31,CEO,Opportunity,95
+223,13,6,Rodolfo,Acero,rodolfo.acero@restauracion.com,+34701 60 17 70,CRM Specialist,Qualified,84
+224,13,5,Casandra,Ángel,casandra.ángel@restauracion.com,+34 842100478,HR Manager,Contacted,76
+225,18,2,Antonio,Roldán,antonio.roldán@donaire.org,+34987 10 94 34,CEO,Contacted,86
+226,1,6,Paulina,Cases,paulina.cases@mineria.com,+34 820 46 26 57,IT Manager,Opportunity,39
+227,19,7,Dani,Navas,dani.navas@comercializadora.es,+34 824 16 85 34,HR Manager,New,22
+228,12,1,Gabino,Luna,gabino.luna@manzano.es,+34 826371833,Business Analyst,New,97
+229,16,9,Calista,Peñalver,calista.peñalver@prado.com,+34976944159,Data Analyst,Qualified,65
+230,15,6,Lucila,Segovia,lucila.segovia@santos.com,+34 886354609,HR Manager,Contacted,28
+231,17,5,Ramona,Tena,ramona.tena@finanzas.com,+34 800 45 18 24,CRM Specialist,Contacted,25
+232,8,3,Emilio,Alcolea,emilio.alcolea@compania.org,+34886 36 49 78,Data Analyst,New,19
+233,19,1,Jose Carlos,Barbero,jose carlos.barbero@comercializadora.es,+34883 61 93 37,Operations Manager,New,68
+234,3,2,Américo,Mir,américo.mir@hermanos.net,+34 973 88 90 39,Operations Manager,Qualified,21
+235,10,6,Cornelio,Vara,cornelio.vara@suministros.net,+34 973 83 91 09,Operations Manager,Customer,31
+236,10,9,Marcial,Colomer,marcial.colomer@suministros.net,+34 941 578 644,CRM Specialist,Opportunity,16
+237,17,2,Fabián,Bartolomé,fabián.bartolomé@finanzas.com,+34900167241,Software Engineer,New,80
+238,1,7,Ángeles,Ferrández,ángeles.ferrández@mineria.com,+34806242403,Data Analyst,Opportunity,8
+239,2,9,Bautista,Fernandez,bautista.fernandez@arrieta.com,+34 824935567,Data Analyst,Customer,72
+240,2,5,Marco,Granados,marco.granados@arrieta.com,+34942416650,Sales Manager,Opportunity,60
+241,12,4,Caridad,Martí,caridad.martí@manzano.es,+34 806010865,Business Analyst,Contacted,59
+242,18,1,Mar,Duarte,mar.duarte@donaire.org,+34 882447461,CEO,Qualified,59
+243,10,9,Horacio,Tolosa,horacio.tolosa@suministros.net,+34 880788201,HR Manager,Qualified,12
+244,1,6,Máximo,Chico,máximo.chico@mineria.com,+34 823 466 428,Operations Manager,Customer,2
+245,19,9,Concepción,Cabeza,concepción.cabeza@comercializadora.es,+34925 612 119,HR Manager,Qualified,88
+246,5,8,Cecilia,Tormo,cecilia.tormo@desarrollo.es,+34975 466 919,CRM Specialist,Qualified,68
+247,14,4,Ulises,Carbó,ulises.carbó@humberto.es,+34 841 703 289,Operations Manager,Qualified,71
+248,7,9,Felicidad,Montalbán,felicidad.montalbán@sastre.org,+34719725681,IT Manager,Contacted,7
+249,2,2,Laura,Pou,laura.pou@arrieta.com,+34847 73 12 48,Software Engineer,Opportunity,64
+250,6,6,Nazaret,Vergara,nazaret.vergara@banca.com,+34849 528 439,Marketing Manager,Opportunity,53
+251,4,4,Bartolomé,Nieto,bartolomé.nieto@hotel.com,+34901 382 614,Marketing Manager,New,12
+252,9,9,Jorge,Baquero,jorge.baquero@soluciones.com,+34943 746 315,IT Manager,Customer,26
+253,19,10,Severiano,Ortiz,severiano.ortiz@comercializadora.es,+34 887 118 956,Software Engineer,New,41
+254,10,8,Octavio,Vargas,octavio.vargas@suministros.net,+34 879 71 05 95,Business Analyst,Contacted,92
+255,13,5,María,Buendía,maría.buendía@restauracion.com,+34825 76 96 90,CRM Specialist,Customer,96
+256,6,8,Ani,Iglesia,ani.iglesia@banca.com,+34983 29 51 05,Sales Manager,Opportunity,66
+257,20,3,Gerónimo,Infante,gerónimo.infante@hnos.com,+34927614860,Software Engineer,Opportunity,62
+258,14,1,Imelda,Pulido,imelda.pulido@humberto.es,+34 942 577 170,CRM Specialist,Contacted,34
+259,11,1,Luz,Zurita,luz.zurita@adora.net,+34948 09 36 72,Marketing Manager,New,91
+260,20,2,Arcelia,Blanes,arcelia.blanes@hnos.com,+34974 387 245,Operations Manager,Contacted,59
+261,15,6,Concha,Calvet,concha.calvet@santos.com,+34 934 297 887,CRM Specialist,Qualified,95
+262,10,10,Clotilde,Calzada,clotilde.calzada@suministros.net,+34948 34 12 10,Marketing Manager,Customer,72
+263,6,4,Benita,Alcalá,benita.alcalá@banca.com,+34 843002219,Marketing Manager,Contacted,49
+264,17,7,Chita,Ruiz,chita.ruiz@finanzas.com,+34 845680177,Operations Manager,New,46
+265,1,5,Luz,Cal,luz.cal@mineria.com,+34 944 519 767,CEO,Contacted,0
+266,13,7,Adolfo,Blanch,adolfo.blanch@restauracion.com,+34828 041 220,Data Analyst,New,84
+267,17,4,Ofelia,Barral,ofelia.barral@finanzas.com,+34 973 90 77 29,Sales Manager,New,3
+268,8,9,Hilario,Vilar,hilario.vilar@compania.org,+34984 551 124,Sales Manager,New,77
+269,8,3,Maxi,Cánovas,maxi.cánovas@compania.org,+34 846656677,Data Analyst,New,52
+270,11,8,Teodosio,Montenegro,teodosio.montenegro@adora.net,+34 732 83 33 09,Sales Manager,New,64
+271,3,3,Dorotea,Ferreras,dorotea.ferreras@hermanos.net,+34807399714,Business Analyst,Qualified,55
+272,11,7,Palmira,Carballo,palmira.carballo@adora.net,+34 926 027 839,IT Manager,Contacted,55
+273,9,7,Silvia,Aguirre,silvia.aguirre@soluciones.com,+34973081225,Data Analyst,Opportunity,80
+274,12,3,Flavio,Izquierdo,flavio.izquierdo@manzano.es,+34 949 136 098,Marketing Manager,Qualified,65
+275,6,2,Anastasia,Solano,anastasia.solano@banca.com,+34 843405486,Operations Manager,Opportunity,88
+276,7,1,Salomé,Andres,salomé.andres@sastre.org,+34 708576692,Operations Manager,New,60
+277,7,10,Lola,Pont,lola.pont@sastre.org,+34 968 51 74 88,Software Engineer,Qualified,89
+278,4,5,Jose Miguel,Gallardo,jose miguel.gallardo@hotel.com,+34927306139,IT Manager,New,57
+279,13,3,Fabiola,Amador,fabiola.amador@restauracion.com,+34 706 168 831,CEO,Contacted,44
+280,3,4,Samuel,Crespo,samuel.crespo@hermanos.net,+34949 89 99 44,Operations Manager,Customer,69
+281,5,9,Noa,Bayo,noa.bayo@desarrollo.es,+34 881 29 50 38,Marketing Manager,Opportunity,89
+282,14,1,Brígida,Pedrero,brígida.pedrero@humberto.es,+34975 962 183,Software Engineer,Opportunity,88
+283,3,2,Ámbar,Badía,ámbar.badía@hermanos.net,+34923 33 03 80,Operations Manager,Contacted,64
+284,3,8,Tecla,Benet,tecla.benet@hermanos.net,+34922822535,HR Manager,Opportunity,42
+285,15,2,Tamara,Vélez,tamara.vélez@santos.com,+34984 311 182,Marketing Manager,Customer,55
+286,8,10,Albert,Uriarte,albert.uriarte@compania.org,+34 847 725 270,Business Analyst,Qualified,66
+287,6,1,Juan José,Ballester,juan josé.ballester@banca.com,+34848 52 16 87,Operations Manager,New,94
+288,13,8,Delfina,Osuna,delfina.osuna@restauracion.com,+34883373070,Business Analyst,New,21
+289,8,6,Cayetana,Arribas,cayetana.arribas@compania.org,+34 988 255 118,Data Analyst,Contacted,10
+290,9,9,Luisina,Guerra,luisina.guerra@soluciones.com,+34821 95 32 18,Business Analyst,Contacted,56
+291,10,7,Juan Antonio,Amador,juan antonio.amador@suministros.net,+34 846 47 24 68,Software Engineer,New,44
+292,2,4,Tristán,Maldonado,tristán.maldonado@arrieta.com,+34 841 014 867,CRM Specialist,Opportunity,58
+293,11,4,Rómulo,Barco,rómulo.barco@adora.net,+34984167249,Sales Manager,New,26
+294,14,1,Abel,Alberola,abel.alberola@humberto.es,+34 917 369 922,Sales Manager,Customer,13
+295,6,4,Luciana,Borja,luciana.borja@banca.com,+34882937127,Software Engineer,New,11
+296,18,1,Rosalía,Vallejo,rosalía.vallejo@donaire.org,+34976 751 056,IT Manager,Customer,45
+297,15,8,Herminia,Montalbán,herminia.montalbán@santos.com,+34 838 103 774,CRM Specialist,Customer,48
+298,6,9,Emelina,Cases,emelina.cases@banca.com,+34 943 967 190,Software Engineer,New,82
+299,16,4,Maxi,Solano,maxi.solano@prado.com,+34 806 92 11 86,CRM Specialist,New,30
+300,6,7,Berto,Mena,berto.mena@banca.com,+34 849009959,Data Analyst,Customer,26
+301,4,2,Teo,Viñas,teo.viñas@hotel.com,+34 877302827,Business Analyst,Customer,53
+302,13,8,Nicolás,Cepeda,nicolás.cepeda@restauracion.com,+34825460764,Sales Manager,Contacted,58
+303,18,4,Carlota,Canales,carlota.canales@donaire.org,+34920 314 672,HR Manager,New,10
+304,3,1,Jacobo,Ferrera,jacobo.ferrera@hermanos.net,+34 875 89 72 22,Sales Manager,Contacted,29
+305,4,3,Begoña,Prat,begoña.prat@hotel.com,+34984142901,CRM Specialist,Opportunity,98
+306,7,3,Angelina,Fabregat,angelina.fabregat@sastre.org,+34981 068 141,IT Manager,Contacted,37
+307,9,3,Micaela,Piñol,micaela.piñol@soluciones.com,+34981764766,IT Manager,Customer,61
+308,19,6,Amando,Lobato,amando.lobato@comercializadora.es,+34 884 967 235,Data Analyst,Qualified,52
+309,5,7,Dafne,Tudela,dafne.tudela@desarrollo.es,+34 885 352 825,Software Engineer,Qualified,8
+310,1,10,Inés,Manrique,inés.manrique@mineria.com,+34981319438,Marketing Manager,Qualified,53
+311,4,1,Tere,Sala,tere.sala@hotel.com,+34 977041215,CRM Specialist,Qualified,95
+312,6,10,Julio César,Francisco,julio césar.francisco@banca.com,+34 983 10 06 97,Sales Manager,Customer,100
+313,17,5,Ámbar,Costa,ámbar.costa@finanzas.com,+34 982759103,Sales Manager,Contacted,63
+314,8,7,Anselma,Castillo,anselma.castillo@compania.org,+34 821 305 202,IT Manager,Customer,92
+315,6,10,Anselmo,Paredes,anselmo.paredes@banca.com,+34 984946848,Operations Manager,Opportunity,37
+316,6,8,Manolo,Farré,manolo.farré@banca.com,+34823411571,Software Engineer,Contacted,99
+317,8,5,Gabino,Noriega,gabino.noriega@compania.org,+34968 295 230,CEO,Qualified,11
+318,14,7,Ulises,Losa,ulises.losa@humberto.es,+34 923 898 596,CRM Specialist,Qualified,3
+319,18,8,Piedad,Sala,piedad.sala@donaire.org,+34987 469 255,Sales Manager,New,16
+320,5,1,Reyes,Palomo,reyes.palomo@desarrollo.es,+34 717 50 69 61,CRM Specialist,Qualified,56
+321,2,4,Luís,Leiva,luís.leiva@arrieta.com,+34888002731,CRM Specialist,Qualified,44
+322,11,3,Mayte,Blanco,mayte.blanco@adora.net,+34943 00 88 99,HR Manager,Opportunity,7
+323,4,10,Héctor,Abella,héctor.abella@hotel.com,+34986247044,IT Manager,New,32
+324,9,1,Rufino,Gallo,rufino.gallo@soluciones.com,+34944 672 033,Software Engineer,Opportunity,63
+325,11,7,Yéssica,Sáez,yéssica.sáez@adora.net,+34872 489 543,CEO,Customer,8
+326,11,3,Natalio,Gutierrez,natalio.gutierrez@adora.net,+34924 940 404,Marketing Manager,Customer,33
+327,10,6,Felix,Martorell,felix.martorell@suministros.net,+34 986 79 44 53,Operations Manager,New,89
+328,13,10,Evaristo,Rivas,evaristo.rivas@restauracion.com,+34 928221076,Marketing Manager,Qualified,29
+329,19,4,Horacio,Murcia,horacio.murcia@comercializadora.es,+34 886 284 737,HR Manager,Opportunity,92
+330,2,8,Chelo,Arribas,chelo.arribas@arrieta.com,+34 874037116,Software Engineer,Qualified,89
+331,13,1,Alfonso,Sanabria,alfonso.sanabria@restauracion.com,+34 971 646 261,Sales Manager,New,75
+332,13,8,Jordán,Figueras,jordán.figueras@restauracion.com,+34800 818 641,Data Analyst,New,84
+333,13,3,Gonzalo,Rosado,gonzalo.rosado@restauracion.com,+34876413161,CEO,Qualified,89
+334,17,6,Régulo,Hoyos,régulo.hoyos@finanzas.com,+34875 30 26 66,HR Manager,New,97
+335,19,2,Samuel,Alcolea,samuel.alcolea@comercializadora.es,+34845 35 25 64,Sales Manager,Opportunity,89
+336,9,2,Isidoro,Ramírez,isidoro.ramírez@soluciones.com,+34874 506 095,Operations Manager,Opportunity,47
+337,10,6,José,Arana,josé.arana@suministros.net,+34949168546,Business Analyst,Opportunity,87
+338,20,3,Aureliano,Amaya,aureliano.amaya@hnos.com,+34913 58 26 56,Software Engineer,Opportunity,46
+339,18,4,Federico,Robles,federico.robles@donaire.org,+34 901319856,Software Engineer,Contacted,59
+340,7,8,Severiano,Portero,severiano.portero@sastre.org,+34844 533 675,Sales Manager,New,67
+341,16,8,Carlota,Cervera,carlota.cervera@prado.com,+34 981358860,CRM Specialist,Customer,20
+342,17,9,Dafne,Crespo,dafne.crespo@finanzas.com,+34 738 70 53 76,Marketing Manager,New,44
+343,18,4,Pablo,Rocamora,pablo.rocamora@donaire.org,+34 942375391,Operations Manager,Customer,57
+344,1,5,Porfirio,Daza,porfirio.daza@mineria.com,+34879 09 78 97,Data Analyst,Qualified,64
+345,16,9,Eligia,Gisbert,eligia.gisbert@prado.com,+34 869 64 19 97,Marketing Manager,Opportunity,5
+346,5,2,Teodora,Abella,teodora.abella@desarrollo.es,+34708 31 73 22,Business Analyst,New,7
+347,2,5,Isa,Prado,isa.prado@arrieta.com,+34945956884,Data Analyst,Opportunity,26
+348,4,4,Severino,Barreda,severino.barreda@hotel.com,+34 683 22 69 93,Marketing Manager,Opportunity,64
+349,7,1,Azahara,Vázquez,azahara.vázquez@sastre.org,+34 926 744 913,CEO,Customer,28
+350,17,2,Yéssica,Folch,yéssica.folch@finanzas.com,+34988 187 641,Software Engineer,Opportunity,7
+351,5,7,Isabel,Barros,isabel.barros@desarrollo.es,+34 974 51 31 81,CEO,Contacted,16
+352,6,3,Cornelio,Valbuena,cornelio.valbuena@banca.com,+34872 862 402,Operations Manager,Opportunity,30
+353,14,3,Perlita,Bayona,perlita.bayona@humberto.es,+34 926557307,IT Manager,Opportunity,20
+354,8,3,Duilio,Serrano,duilio.serrano@compania.org,+34875 132 428,CEO,Customer,21
+355,7,4,Pacífica,Badía,pacífica.badía@sastre.org,+34984 876 106,Software Engineer,Qualified,82
+356,3,5,Carmina,Fortuny,carmina.fortuny@hermanos.net,+34 614442908,IT Manager,New,92
+357,7,5,Carlota,Benito,carlota.benito@sastre.org,+34885508977,Operations Manager,Qualified,85
+358,18,6,Noa,Viana,noa.viana@donaire.org,+34901441116,Sales Manager,Contacted,27
+359,19,5,Gema,Gárate,gema.gárate@comercializadora.es,+34873 79 60 25,Sales Manager,Customer,83
+360,18,3,Marianela,Redondo,marianela.redondo@donaire.org,+34 883 472 221,Operations Manager,Customer,98
+361,15,2,Eulalia,Andrés,eulalia.andrés@santos.com,+34824 33 44 87,IT Manager,Opportunity,30
+362,16,1,Fernanda,Aragonés,fernanda.aragonés@prado.com,+34828 60 20 06,Data Analyst,Contacted,10
+363,10,10,Noa,Figueras,noa.figueras@suministros.net,+34902 01 28 31,HR Manager,Opportunity,8
+364,8,4,Leandra,Guardia,leandra.guardia@compania.org,+34984 47 81 47,HR Manager,New,9
+365,2,10,Javier,Carlos,javier.carlos@arrieta.com,+34810 31 89 97,Software Engineer,Customer,63
+366,12,10,Rogelio,Almagro,rogelio.almagro@manzano.es,+34807 164 890,Business Analyst,New,80
+367,17,6,Modesto,Calvo,modesto.calvo@finanzas.com,+34823 07 68 70,HR Manager,Opportunity,48
+368,2,7,Sebastian,Bermudez,sebastian.bermudez@arrieta.com,+34943 433 321,Marketing Manager,Opportunity,85
+369,1,10,Kike,Asenjo,kike.asenjo@mineria.com,+34925067922,HR Manager,Opportunity,89
+370,11,7,Ale,Mosquera,ale.mosquera@adora.net,+34 803 65 69 89,Software Engineer,New,79
+371,2,7,Mireia,Peñalver,mireia.peñalver@arrieta.com,+34 939 42 03 23,Marketing Manager,New,18
+372,3,7,Angelino,Serra,angelino.serra@hermanos.net,+34 886948019,IT Manager,Customer,97
+373,14,3,Alejo,Ibáñez,alejo.ibáñez@humberto.es,+34 902 205 243,Marketing Manager,New,35
+374,8,7,Cosme,Fiol,cosme.fiol@compania.org,+34 985628443,Data Analyst,Qualified,1
+375,13,3,Eva María,Casanova,eva maría.casanova@restauracion.com,+34 879831388,Marketing Manager,Customer,37
+376,20,1,Azahar,Cordero,azahar.cordero@hnos.com,+34845 575 815,Operations Manager,Opportunity,56
+377,8,2,Lucas,Agudo,lucas.agudo@compania.org,+34 822544648,Operations Manager,Qualified,25
+378,16,8,Ramona,Pol,ramona.pol@prado.com,+34 845470117,CRM Specialist,Opportunity,54
+379,16,4,Pacífica,Rios,pacífica.rios@prado.com,+34879 44 18 26,Business Analyst,Opportunity,14
+380,1,5,Elena,Zamora,elena.zamora@mineria.com,+34 822 204 045,CRM Specialist,Opportunity,85
+381,2,9,Mateo,Pardo,mateo.pardo@arrieta.com,+34921 402 076,Business Analyst,Customer,80
+382,9,6,Nicodemo,Anguita,nicodemo.anguita@soluciones.com,+34 926 820 835,Software Engineer,New,13
+383,9,2,Ciriaco,Ferrández,ciriaco.ferrández@soluciones.com,+34671535461,Business Analyst,Qualified,11
+384,5,1,Cirino,Morata,cirino.morata@desarrollo.es,+34 879 06 13 62,Marketing Manager,New,70
+385,11,7,Chelo,Teruel,chelo.teruel@adora.net,+34 985 40 40 06,Sales Manager,Opportunity,63
+386,14,6,Magdalena,Duran,magdalena.duran@humberto.es,+34 951241879,Data Analyst,Customer,99
+387,12,6,Miriam,Santiago,miriam.santiago@manzano.es,+34807 05 33 46,Data Analyst,Contacted,9
+388,20,1,Alejo,Perelló,alejo.perelló@hnos.com,+34 975090280,IT Manager,Customer,10
+389,5,3,Severiano,Lucena,severiano.lucena@desarrollo.es,+34937998588,Sales Manager,Contacted,15
+390,8,2,Mireia,Alegre,mireia.alegre@compania.org,+34 975 80 12 68,Software Engineer,Customer,49
+391,13,10,Cristina,Sanabria,cristina.sanabria@restauracion.com,+34 848 696 659,Operations Manager,Customer,31
+392,11,8,Óscar,Roda,óscar.roda@adora.net,+34 848 005 644,Sales Manager,Contacted,4
+393,12,5,Evelia,Colomer,evelia.colomer@manzano.es,+34887 389 537,Operations Manager,New,62
+394,15,1,Aránzazu,Chacón,aránzazu.chacón@santos.com,+34949 918 044,Data Analyst,Contacted,26
+395,11,9,Graciano,Martínez,graciano.martínez@adora.net,+34 881383597,Marketing Manager,Qualified,46
+396,6,2,Nélida,Piquer,nélida.piquer@banca.com,+34944160399,Business Analyst,Contacted,87
+397,6,5,Mercedes,Hidalgo,mercedes.hidalgo@banca.com,+34848 63 13 77,Sales Manager,New,75
+398,20,3,Patricia,Fuertes,patricia.fuertes@hnos.com,+34 678 08 25 91,Sales Manager,Customer,23
+399,10,4,Adelia,Tapia,adelia.tapia@suministros.net,+34 902 82 90 25,Operations Manager,Qualified,82
+400,2,2,Rico,Vila,rico.vila@arrieta.com,+34 981 365 212,Business Analyst,Customer,81
+401,2,8,Felipe,Martin,felipe.martin@arrieta.com,+34 988 020 335,Business Analyst,Opportunity,74
+402,20,5,Almudena,Romero,almudena.romero@hnos.com,+34 983 542 770,Operations Manager,Contacted,86
+403,19,9,Esperanza,Donaire,esperanza.donaire@comercializadora.es,+34 820 55 87 27,Operations Manager,New,80
+404,16,8,Rómulo,Zamorano,rómulo.zamorano@prado.com,+34 943388688,Software Engineer,Qualified,100
+405,16,5,Chucho,Juliá,chucho.juliá@prado.com,+34 849 904 593,CEO,Contacted,84
+406,13,9,Cesar,Almeida,cesar.almeida@restauracion.com,+34 978 89 26 43,Marketing Manager,Contacted,61
+407,3,10,Alejandra,Sosa,alejandra.sosa@hermanos.net,+34 849 08 95 35,IT Manager,Opportunity,29
+408,8,8,Fabio,Gil,fabio.gil@compania.org,+34 981941628,CRM Specialist,New,45
+409,6,4,Carmen,Osorio,carmen.osorio@banca.com,+34926295941,Data Analyst,New,17
+410,15,7,Sandalio,Pagès,sandalio.pagès@santos.com,+34 882 23 24 64,Marketing Manager,Qualified,3
+411,8,8,María Belén,Tapia,maría belén.tapia@compania.org,+34 833 877 671,Business Analyst,Contacted,70
+412,9,4,Chita,Riera,chita.riera@soluciones.com,+34980 880 522,IT Manager,Qualified,65
+413,20,10,Efraín,Múñiz,efraín.múñiz@hnos.com,+34 959946627,Data Analyst,New,35
+414,6,6,Marcia,Alberdi,marcia.alberdi@banca.com,+34819 900 070,Data Analyst,Contacted,24
+415,20,5,Íngrid,Borrego,íngrid.borrego@hnos.com,+34871337861,Data Analyst,Opportunity,4
+416,11,4,Clemente,Rebollo,clemente.rebollo@adora.net,+34841 900 787,CEO,Opportunity,50
+417,14,1,José Manuel,Rincón,josé manuel.rincón@humberto.es,+34901 06 71 93,CEO,Customer,5
+418,17,1,Luciano,Farré,luciano.farré@finanzas.com,+34848 50 29 44,IT Manager,Contacted,78
+419,17,6,Wilfredo,Mesa,wilfredo.mesa@finanzas.com,+34901 94 65 15,Marketing Manager,Opportunity,69
+420,13,10,Trini,Manrique,trini.manrique@restauracion.com,+34806520121,Operations Manager,Qualified,88
+421,11,4,María Del Carmen,Parra,maría del carmen.parra@adora.net,+34880 530 974,Marketing Manager,New,43
+422,7,7,Pepe,Falcó,pepe.falcó@sastre.org,+34 926 13 65 47,HR Manager,Opportunity,40
+423,3,6,Juanita,Peñas,juanita.peñas@hermanos.net,+34 973 16 32 57,Marketing Manager,Contacted,77
+424,7,6,Manuel,Cornejo,manuel.cornejo@sastre.org,+34 946151058,CRM Specialist,Qualified,90
+425,1,4,Elena,Estevez,elena.estevez@mineria.com,+34 988782352,Operations Manager,Opportunity,87
+426,19,7,José Luis,Mendizábal,josé luis.mendizábal@comercializadora.es,+34 877730910,Business Analyst,Customer,53
+427,3,5,Fátima,Gutierrez,fátima.gutierrez@hermanos.net,+34 928 83 56 92,Sales Manager,Opportunity,47
+428,14,1,Amada,Vicente,amada.vicente@humberto.es,+34946244575,CRM Specialist,New,1
+429,2,3,Gabriel,Calvet,gabriel.calvet@arrieta.com,+34843 592 604,HR Manager,Contacted,16
+430,6,3,Primitiva,Morante,primitiva.morante@banca.com,+34 980 52 02 24,Sales Manager,Qualified,28
+431,6,4,Alejandra,Lledó,alejandra.lledó@banca.com,+34947 414 437,HR Manager,Qualified,44
+432,7,2,Régulo,Meléndez,régulo.meléndez@sastre.org,+34873036275,CEO,Opportunity,54
+433,9,1,Fausto,Acedo,fausto.acedo@soluciones.com,+34983 009 385,HR Manager,Opportunity,63
+434,5,6,Ascensión,Luján,ascensión.luján@desarrollo.es,+34 944 76 51 68,Data Analyst,Contacted,2
+435,12,2,Cruz,Ayllón,cruz.ayllón@manzano.es,+34 901844523,CEO,New,50
+436,13,9,Nidia,Jurado,nidia.jurado@restauracion.com,+34 887507722,HR Manager,Contacted,24
+437,17,3,Delia,Revilla,delia.revilla@finanzas.com,+34962330374,Business Analyst,Opportunity,23
+438,16,7,Aura,Collado,aura.collado@prado.com,+34842 83 98 92,CRM Specialist,Contacted,99
+439,1,7,Paola,Campo,paola.campo@mineria.com,+34941867933,Business Analyst,Contacted,43
+440,8,9,Delia,Seguí,delia.seguí@compania.org,+34920828039,HR Manager,New,54
+441,8,3,Aureliano,Laguna,aureliano.laguna@compania.org,+34 803299464,Software Engineer,Opportunity,100
+442,14,3,Jose Manuel,Amigó,jose manuel.amigó@humberto.es,+34980 594 945,CRM Specialist,Customer,56
+443,10,2,Amaya,Verdejo,amaya.verdejo@suministros.net,+34 981 48 19 89,Marketing Manager,New,41
+444,7,7,Leyre,Álamo,leyre.álamo@sastre.org,+34822028419,Marketing Manager,Customer,6
+445,1,6,Julie,Téllez,julie.téllez@mineria.com,+34 983483868,Data Analyst,Contacted,77
+446,9,7,Olga,Elías,olga.elías@soluciones.com,+34 824 39 58 43,IT Manager,Opportunity,34
+447,4,9,Hugo,Pedro,hugo.pedro@hotel.com,+34 843 76 53 18,CEO,Customer,3
+448,4,9,Rosalva,Medina,rosalva.medina@hotel.com,+34 923 08 86 80,Sales Manager,New,37
+449,4,1,Celia,Blasco,celia.blasco@hotel.com,+34841 248 625,Software Engineer,Contacted,56
+450,10,8,Elodia,Bermúdez,elodia.bermúdez@suministros.net,+34886541228,Operations Manager,Qualified,14
+451,8,4,Amanda,Calvet,amanda.calvet@compania.org,+34978 42 88 97,Business Analyst,Opportunity,77
+452,7,10,Anunciación,Soria,anunciación.soria@sastre.org,+34 943 14 93 75,Sales Manager,Qualified,0
+453,16,2,Rodrigo,Aguado,rodrigo.aguado@prado.com,+34 927640524,IT Manager,Contacted,71
+454,10,2,Iker,Cabeza,iker.cabeza@suministros.net,+34 873 233 751,Software Engineer,Opportunity,73
+455,11,5,Desiderio,Egea,desiderio.egea@adora.net,+34 978 71 97 33,IT Manager,New,79
+456,5,5,Teresita,Guerrero,teresita.guerrero@desarrollo.es,+34982 69 39 22,CEO,Opportunity,76
+457,1,10,Paloma,Murcia,paloma.murcia@mineria.com,+34842 81 79 61,HR Manager,Opportunity,26
+458,20,4,Luís,Busquets,luís.busquets@hnos.com,+34710 026 707,Sales Manager,Opportunity,91
+459,1,6,Remigio,Huguet,remigio.huguet@mineria.com,+34 983 086 343,IT Manager,Customer,44
+460,12,5,Eusebia,Arnal,eusebia.arnal@manzano.es,+34 661 628 989,Data Analyst,Contacted,92
+461,3,8,Vicente,Lumbreras,vicente.lumbreras@hermanos.net,+34824 292 437,HR Manager,Qualified,70
+462,10,2,José María,Plana,josé maría.plana@suministros.net,+34690402439,CRM Specialist,Contacted,87
+463,6,5,Samuel,Carballo,samuel.carballo@banca.com,+34 976031908,Operations Manager,Contacted,44
+464,11,8,Emilio,Cuesta,emilio.cuesta@adora.net,+34887 08 55 98,IT Manager,Customer,18
+465,5,9,Ernesto,Bertrán,ernesto.bertrán@desarrollo.es,+34979936613,Business Analyst,Qualified,21
+466,13,10,Aurelia,Rovira,aurelia.rovira@restauracion.com,+34 976448030,Operations Manager,Opportunity,64
+467,4,2,Marita,Osuna,marita.osuna@hotel.com,+34 925 80 79 48,Software Engineer,Customer,20
+468,2,10,Rodrigo,Bravo,rodrigo.bravo@arrieta.com,+34843510565,Marketing Manager,Qualified,2
+469,3,4,Gilberto,Mancebo,gilberto.mancebo@hermanos.net,+34 927 09 24 23,Software Engineer,Opportunity,60
+470,11,6,Hortensia,Alcolea,hortensia.alcolea@adora.net,+34 826 439 325,HR Manager,Contacted,39
+471,20,4,Tamara,Heras,tamara.heras@hnos.com,+34 988 833 780,IT Manager,Qualified,44
+472,5,2,Flora,Escolano,flora.escolano@desarrollo.es,+34 877 195 007,HR Manager,Qualified,82
+473,2,7,Encarna,Santamaria,encarna.santamaria@arrieta.com,+34920159800,Data Analyst,New,55
+474,6,6,David,Carbó,david.carbó@banca.com,+34 949 961 232,Data Analyst,Opportunity,95
+475,6,7,Bibiana,Porcel,bibiana.porcel@banca.com,+34 820139622,Data Analyst,New,47
+476,9,3,Marcelo,Villa,marcelo.villa@soluciones.com,+34874 91 71 46,Sales Manager,Qualified,57
+477,12,3,Miguela,Bayona,miguela.bayona@manzano.es,+34 900432501,Software Engineer,New,75
+478,20,8,Celso,Rovira,celso.rovira@hnos.com,+34 873059564,Business Analyst,Qualified,54
+479,2,6,Pedro,Quintero,pedro.quintero@arrieta.com,+34956 019 329,IT Manager,Contacted,26
+480,12,4,Silvestre,Sanz,silvestre.sanz@manzano.es,+34885 63 03 01,Operations Manager,Customer,48
+481,18,5,Kike,Huguet,kike.huguet@donaire.org,+34 927 06 58 20,CRM Specialist,Contacted,22
+482,4,3,Pepe,Luís,pepe.luís@hotel.com,+34876051159,Operations Manager,Customer,9
+483,7,9,Virgilio,Godoy,virgilio.godoy@sastre.org,+34825597937,Sales Manager,Customer,4
+484,10,3,Vasco,Posada,vasco.posada@suministros.net,+34 985953310,IT Manager,Customer,10
+485,16,4,Prudencia,Tormo,prudencia.tormo@prado.com,+34986 410 915,Operations Manager,Opportunity,38
+486,14,5,Eliseo,Alberdi,eliseo.alberdi@humberto.es,+34941877313,Sales Manager,Opportunity,40
+487,14,8,Maxi,Rius,maxi.rius@humberto.es,+34828 274 144,CRM Specialist,Customer,91
+488,7,4,Julieta,Román,julieta.román@sastre.org,+34928 45 47 64,Sales Manager,Contacted,81
+489,6,2,Azahara,Hierro,azahara.hierro@banca.com,+34 925998553,Business Analyst,Customer,80
+490,15,4,Julio,Cal,julio.cal@santos.com,+34 882 709 916,CRM Specialist,Contacted,34
+491,18,2,Manolo,Santiago,manolo.santiago@donaire.org,+34986130099,Data Analyst,Contacted,68
+492,19,6,Albina,Martín,albina.martín@comercializadora.es,+34 828 222 185,CEO,Customer,61
+493,3,3,Eva,Pou,eva.pou@hermanos.net,+34980 58 27 94,Operations Manager,Customer,30
+494,17,4,Octavio,Escolano,octavio.escolano@finanzas.com,+34887 12 91 88,IT Manager,Opportunity,95
+495,2,6,Marisela,Elías,marisela.elías@arrieta.com,+34 874 78 38 29,HR Manager,Customer,15
+496,6,8,Ramiro,Cárdenas,ramiro.cárdenas@banca.com,+34 927 381 781,HR Manager,Qualified,36
+497,15,3,Ximena,Lastra,ximena.lastra@santos.com,+34 975406016,Operations Manager,Qualified,93
+498,12,9,Abraham,Cardona,abraham.cardona@manzano.es,+34 882 52 86 68,Sales Manager,Opportunity,20
+499,13,10,Encarnita,Vall,encarnita.vall@restauracion.com,+34928531731,Data Analyst,Qualified,74
+500,15,9,Edmundo,Bernal,edmundo.bernal@santos.com,+34867882050,Operations Manager,New,56

@@ -1,0 +1,9 @@
+product_id,product_name,category,description,price,is_active
+1,CRM Pro,CRM,CRM Pro solution,1499,True
+2,CRM Enterprise,CRM,CRM Enterprise solution,2999,True
+3,Marketing Automation,Marketing,Marketing Automation solution,999,True
+4,Help Desk,Support,Help Desk solution,799,True
+5,ERP Enterprise,ERP,ERP Enterprise solution,3999,True
+6,Sales Analytics,Analytics,Sales Analytics solution,1299,True
+7,Customer Portal,Customer Experience,Customer Portal solution,599,True
+8,AI Lead Scoring,Artificial Intelligence,AI Lead Scoring solution,1899,True
