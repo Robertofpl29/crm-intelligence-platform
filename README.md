@@ -2,13 +2,13 @@ CRM Intelligence Platform
 
 Plataforma de análisis de CRM que simula el ciclo completo de una operación de ventas y marketing: generación de datos, almacenamiento en base de datos relacional, análisis con SQL, y visualización en un dashboard interactivo.
 
-🎯 Objetivo
+Objetivo
 
 Automatizar y analizar el ciclo completo de una campaña de marketing y ventas: desde la generación de contactos y empresas, pasando por el seguimiento de actividades y correos, hasta el cierre de negocios (deals) y el reporte final de resultados.
 
 Este proyecto simula un entorno real de CRM con datos sintéticos pero realistas, para practicar y demostrar habilidades en ingeniería de datos, SQL y visualización de negocio.
 
-🏗️ Arquitectura / Stack Tecnológico
+Arquitectura / Stack Tecnológico
 
 
 Python (pandas, Faker) → generación de datos simulados
@@ -17,7 +17,7 @@ SQL → modelado, carga y queries de segmentación/análisis
 Power BI → dashboard interactivo de resultados
 
 
-📊 Estructura del Proyecto
+Estructura del Proyecto
 
 crm-intelligence-platform/
 ├── database/
@@ -43,14 +43,14 @@ crm-intelligence-platform/
 │   └── erd.png
 └── images/                 
 
-🗄️ Modelo de Datos
+Modelo de Datos
 
 La base de datos está compuesta por 9 tablas relacionadas:
 
 ![alt text](image.png)
 
 
-📈 Dashboard
+Dashboard
 
 El dashboard muestra:
 
@@ -62,7 +62,7 @@ Segmentación de contactos por lead status y fuente de adquisición
 Score promedio de leads por status
 
 
-🔍 Queries destacadas
+Queries destacadas
 
 Embudo completo de conversión por contacto (actividad web → email → deal cerrado):
 
@@ -81,7 +81,7 @@ LEFT JOIN deals d ON ct.contact_id = d.contact_id
 GROUP BY ct.contact_id, contacto, ct.lead_status
 ORDER BY revenue_generado DESC;
 
-📌 Aprendizajes 
+Aprendizajes 
 
 
 Diseño de un modelo relacional normalizado para CRM
@@ -91,7 +91,7 @@ Construcción de dashboards interactivos con Power BI
 Próximo paso: integrar un workflow real de HubSpot para automatizar el envío de campañas según segmentación
 
 
-👤 Autor
+Autor
 
 Roberto Palacios Lara
 LinkedIn · GitHub
